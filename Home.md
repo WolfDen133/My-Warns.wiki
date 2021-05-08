@@ -18,7 +18,7 @@ You can warn multiple people at the same time buy separating there names out usi
 
 > `/seewarns <string: player>` 
 
-`<player> is the player you want to see the warns of, this is the exact same information a player could see on there end by executing `/mywarns`, you can execute this command as console or a player.
+`<player>` is the player you want to see the warns of, this is the exact same information a player could see on there end by executing `/mywarns`, you can execute this command as console or a player.
 
 > `/mywarns` 
 
