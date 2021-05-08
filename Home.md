@@ -29,3 +29,47 @@ Much alike `/seewarns` this will list your own warns for you to see, take note o
 This command simply lists the current online players of the server, it separates out the ops and regular players for ease of access, you can execute this command as console or a player.
 
 # API 
+
+ID format comes in "playerid:warnid" 
+
+Add warn:
+
+  Adds a warn to a spasific player
+  ```php 
+  $this->getServer()->getPlugin("MyWarns")->addWarn("WolfDen133", "Profanity");
+  ```
+  
+Remove warn: 
+
+  Removes the warn with that ID if valid
+  ```php
+  $this->getServer()->getPlugin("MyWarns")->removeWarn($id);
+  ```
+
+Has warn:
+
+  Returns true, if the warn ID is valid, else returns false
+  ```php
+  $this->getServer()->getPlugin("MyWarns")->hasWarn($id);
+  ```
+  
+Get ID:
+
+  Gets the players ID
+  ```php
+  $this->getServer()->getPlugin("MyWarns")->getID("WolfDen133");
+  ```
+  
+Get warns:
+
+  Gets the warns of a player by name
+  ```php
+  $this->getServer()->getPlugin("MyWarns")->getWarns("WolfDen133");
+  ```
+  
+Get player name by ID:
+
+  Returns the player name from the ID if valid
+  ```php
+  $this->getServer()->getPlugin("MyWarns")->getPlayerNameFromID($id);
+  ```
